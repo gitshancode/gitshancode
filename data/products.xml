@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <product_id>1</product_id>
+        <product_name>token prabayar</product_name>
+        <product_description>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit consequuntur atque vero, veritatis
+            magnam voluptatem facilis odit corporis eligendi aliquam molestiae accusamus pariatur cupiditate quod
+            sit voluptatibus dolorem non quas
+        </product_description>
+        <product_price>Rp. 100.000</product_price>
+    </product>
+    <product>
+        <product_id>2</product_id>
+        <product_name>pulsa</product_name>
+        <product_description>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit consequuntur atque vero, veritatis
+            magnam voluptatem facilis odit corporis eligendi aliquam molestiae accusamus pariatur cupiditate quod
+            sit voluptatibus dolorem non quas
+        </product_description>
+        <product_price>Rp. 200.000</product_price>
+    </product>
+    <product>
+        <product_id>3</product_id>
+        <product_name>paket data</product_name>
+        <product_description>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit consequuntur atque vero, veritatis
+            magnam voluptatem facilis odit corporis eligendi aliquam molestiae accusamus pariatur cupiditate quod
+            sit voluptatibus dolorem non quas
+        </product_description>
+        <product_price />
+    </product>
+    <product>
+        <product_id>4</product_id>
+        <product_name>sim card</product_name>
+        <product_description>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit consequuntur atque vero, veritatis
+            magnam voluptatem facilis odit corporis eligendi aliquam molestiae accusamus pariatur cupiditate quod
+            sit voluptatibus dolorem non quas
+        </product_description>
+        <product_price>Rp. 300.000</product_price>
+    </product>
+    <product>
+        <product_id>5</product_id>
+        <product_name>ponsel</product_name>
+        <product_description>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit consequuntur atque vero, veritatis
+            magnam voluptatem facilis odit corporis eligendi aliquam molestiae accusamus pariatur cupiditate quod
+            sit voluptatibus dolorem non quas
+        </product_description>
+        <product_price>Rp. 400.000</product_price>
+    </product>
+</products>
